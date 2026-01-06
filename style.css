@@ -1,0 +1,126 @@
+
+   header {
+    background-image:url('https://i.pinimg.com/originals/3d/c3/d2/3dc3d26d02d666ab5b664c8d039f4b2f.gif');
+    weight: 50%;
+    height: 200px; 
+    filter:brightness(80%);
+        font-family: 'times new roman', serif;
+        font-size: 16px;
+        text-align: center;
+        color: lab(95.4% -1.98 -0.7);
+
+
+    }
+
+ .navbar {
+  
+  justify-content: center; /* Centra los elementos hijos horizontalmente */
+  align-items: center; /* Centra verticalmente (opcional, para navbar alta) */
+  width: 100%;
+  background-color: #333;
+  padding: 10px 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px; /* Espacio entre los enlaces */
+}
+
+.nav-links a {
+    justify-content: center;
+    align-items: center;
+  color: white;
+  text-decoration: none;
+}
+   h1 {
+        font-family: 'GrenzeGotisch-Regular.ttf', serif;
+        color: hwb(184 83% 11%);
+        font-size: 20px;
+    }
+    
+
+    body {
+        text-align: center;
+        background-image: url('https://images.pexels.com/photos/35120605/pexels-photo-35120605.jpeg');      
+        background-color: hwb(187 77% 19%);
+        font-family: 'GrenzeGotisch-Regular.ttf', serif       
+        ;}           
+
+    p {
+        content: '\ea25';
+        font-size: 16px;
+        line-height: 1.5;
+        color: hsl(184, 83%, 49%);
+    }
+
+    .reloj {
+    font-size: 4rem;
+    color: #00ff00; /* Verde neón */
+    background: #111;
+    padding: 2rem 4rem;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 0, 0.7);
+}
+
+.reloj-container {
+    background-color: #1e222a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.reloj {
+    font-size: 4rem; /* Tamaño grande */
+    color: #61dafb; /* Color brillante */
+    text-align: center;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #61dafb;
+}
+
+.carousel-container {
+  overflow: hidden; /* Oculta las imágenes que no están en vista */
+  width: 100%;
+  position: relative;
+}
+
+.carousel-track {
+  display: flex; /* Alinea las imágenes en fila */
+  width: 300%; /* 100% * número de imágenes */
+  transition: transform 0.5s ease-in-out; /* Transición suave */
+}
+
+.carousel-slide {
+  width: 100%; /* Cada imagen ocupa el 100% del contenedor padre */
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: auto;
+}
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}       
+.carousel-button.prev {
+  left: 10px;
+}
+.carousel-button.next {
+  right: 10px;
+}
+footer {
+    background-color: hwb(187 77% 19%);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
